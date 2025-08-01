@@ -1,0 +1,15 @@
+/* Colores institucionales */
+.primary-color { color: #007F00; } /* Verde */
+.primary-bg { background-color: #007F00; }
+.secondary-bg { background-color: #f8f9fa; } /* Fondo claro */
+
+/* Ajustes generales */
+body {
+    font-family: 'Figtree', sans-serif;
+    background-color: #f4f4f4;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
